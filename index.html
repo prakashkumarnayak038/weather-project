@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Forecast</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Weather Forecast</h1>
+        </header>
+        <section class="search-section">
+            <input type="text" placeholder="Enter city name">
+            <button>Search</button>
+        </section>
+        <section class="current-weather">
+            <h2>Current Weather</h2>
+
+            <div class="weather-card">
+                <div class="weather-icon">☀️</div>
+                <h3>28°C</h3>
+                <p>Sunny</p>
+                <p>Humidity: 60%</p>
+                <p>Wind Speed: 10 km/h</p>
+            </div>
+        </section>
+        <section class="forecast">
+            <h2>3-Day Forecast</h2>
+
+            <div class="forecast-cards">
+
+                <div class="forecast-card">
+                    <div class="forecast-icon">☀️</div>
+                    <p>Monday</p>
+                    <p>Min: 22°C</p>
+                    <p>Max: 30°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <div class="forecast-icon">☁️</div>
+                    <p>Tuesday</p>
+                    <p>Min: 20°C</p>
+                    <p>Max: 27°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <div class="forecast-icon">🌧</div>
+                    <p>Wednesday</p>
+                    <p>Min: 19°C</p>
+                    <p>Max: 25°C</p>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
